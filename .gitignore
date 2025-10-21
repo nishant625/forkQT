@@ -1,0 +1,33 @@
+# Qt Build files
+build-*
+*.pro.user
+*.pro.user.*
+*.autosave
+
+# C++ compiled files
+*.o
+*.obj
+*.so
+*.a
+*.exe
+*.dll
+*.dylib
+
+# Qt Creator files
+CMakeLists.txt.user
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build directories
+build/
+debug/
+release/
+
